@@ -1,5 +1,5 @@
 project('StartWine',
-	version: '423',
+	version: '424',
 	license: 'GPL-3.0'
 )
 
